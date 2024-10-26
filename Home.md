@@ -20,7 +20,7 @@ todo: add set functions
 
 todo : [option ? to] enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" 
 
-todo: add sorted-set functions (?)
+todo: add sorted-set functions (?) would be very groovy
 
 todo: add next round of better return codes and error catching
 
