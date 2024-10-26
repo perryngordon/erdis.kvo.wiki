@@ -16,7 +16,9 @@ todo: add flag to set a custom subject
 
 todo: add set functions
 
-todo : enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" 
+~
+
+todo : [option ? to] enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" 
 
 todo: add sorted-set functions (?)
 
