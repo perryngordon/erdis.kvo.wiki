@@ -2,7 +2,7 @@ Welcome to the erdis.kvo wiki!
 
 mvp / poc; 
 
-doing limited functionality for lists, and maybe sets 
+doing limited functionality for lists
 
 use nats request/reply function to call erdis.kvo which will operate on nats k/v value as if it were a list (append, remove, find) 
 
@@ -15,6 +15,8 @@ todo: add jetstream flag to enable listening on a pull consumer thus allowing er
 todo: add flag to set a custom subject 
 
 todo: debug flag
+
+todo: add set functions
 
 
  
