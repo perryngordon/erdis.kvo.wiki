@@ -8,8 +8,6 @@ use nats request/reply function to call erdis.kvo which will operate on nats k/v
 
 ---
 
-todo: expose existing list_find function
-
 todo: add flag to set a custom subject
 
 todo: add jetstream flag to enable listening on a pull consumer thus allowing erdis.kvo to have multiple instances running and working as a queue group 
