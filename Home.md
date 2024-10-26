@@ -6,17 +6,13 @@ currently only has some list functions
 ___
 use nats request/reply function to call erdis.kvo which will operate on nats k/v value as if it were a list (append, remove, find) 
 
-
-currently no k/v locking or update-collision detection is implemented
-
 ---
+
 todo: expose existing list_find function
 
 todo: add jetstream flag to enable listening on a pull consumer thus allowing erdis.kvo to have multiple instances running and working as a queue group
 
 todo: add flag to set a custom subject 
-
-todo: debug flag
 
 todo: add set functions
 
@@ -24,4 +20,6 @@ todo : enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs 
 
 todo: add sorted-set functions (?)
 
- 
+todo: debug flag
+
+todo: implement option for k/v locking or update-collision detection  
