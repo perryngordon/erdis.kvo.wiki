@@ -10,6 +10,7 @@ use nats request/reply function to call erdis.kvo which will operate on nats k/v
 currently no k/v locking or update-collision detection is implemented
 
 ---
+todo: expose find function
 
 todo: add jetstream flag to enable listening on a pull consumer thus allowing erdis.kvo to have multiple instances running and working as a queue group
 
