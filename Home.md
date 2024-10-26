@@ -26,4 +26,4 @@ todo: add next round of better return codes and error catching
 
 todo: debug flag
 
-todo: implement option for k/v locking or update-collision detection  
+todo: implement option for k/v locking and/or update-collision detection  
