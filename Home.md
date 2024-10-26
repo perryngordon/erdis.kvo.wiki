@@ -20,6 +20,8 @@ todo : enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs 
 
 todo: add sorted-set functions (?)
 
+todo: add next round of better return codes and error catching
+
 todo: debug flag
 
 todo: implement option for k/v locking or update-collision detection  
