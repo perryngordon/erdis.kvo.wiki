@@ -9,6 +9,7 @@ use nats request/reply function to call erdis.kvo which will operate on nats k/v
 
 no k/v locking or update-collision detection implemented atm, so if mutiple updates to the same k/v key happen close in time it is possible only one of them will get persisted
 
+---
 
 todo: add jetstream flag to enable listening on a pull consumer thus allowing erdis.kvo to have multiple instances running and working as a queue group
 
