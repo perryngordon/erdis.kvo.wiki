@@ -1,9 +1,9 @@
 Welcome to the erdis.kvo wiki!
-
+___
 mvp / poc; 
 
 doing limited functionality for lists
-
+___
 use nats request/reply function to call erdis.kvo which will operate on nats k/v value as if it were a list (append, remove, find) 
 
 
