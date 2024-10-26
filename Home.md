@@ -1,6 +1,6 @@
 Welcome to the erdis.kvo wiki!
 ___
-mvp / poc; 
+mvp / poc 
 
 doing limited functionality for lists
 ___
