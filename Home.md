@@ -20,6 +20,8 @@ todo: debug flag
 
 todo: add set functions
 
-todo : enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" (?)
+todo : enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" 
+
+todo: add sorted-set functions (?)
 
  
