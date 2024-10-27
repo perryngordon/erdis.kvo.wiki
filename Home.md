@@ -18,6 +18,8 @@ todo: add sorted-set functions
 
 todo: add next round of better return codes and error catching
 
+todo: logging
+
 todo: debug flag
 
 todo: [option ? to] enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" 
