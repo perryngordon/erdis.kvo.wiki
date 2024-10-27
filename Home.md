@@ -8,15 +8,15 @@ use nats request/reply function to call erdis.kvo which will operate on nats k/v
 
 ---
 
-todo: add set functions
-
 todo: add jetstream flag to enable listening on a pull consumer thus allowing erdis.kvo to have multiple instances running and working as a queue group 
 
 todo: add list_pop function
 
 ~
 
-todo : [option ? to] enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" 
+todo: [option ? to] enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" 
+
+todo: add set functions 
 
 todo: add sorted-set functions 
 
