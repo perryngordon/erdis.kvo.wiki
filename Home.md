@@ -10,7 +10,6 @@ use nats request/reply function to call erdis.kvo which will operate on nats k/v
 
 todo: add jetstream flag to enable listening on a pull consumer thus allowing erdis.kvo to have multiple instances running and working as a queue group 
 
-todo: add list_pop function
 
 ~
 
