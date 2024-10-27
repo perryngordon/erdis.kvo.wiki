@@ -8,7 +8,7 @@ use nats request/reply function to call erdis.kvo which will operate on nats k/v
 
 ---
 
-todo: list_set(index), list_get(index)
+todo: add list functions list_set(index), and list_get(index)
 
 todo: add json dictionary functions
 
