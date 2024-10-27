@@ -8,18 +8,18 @@ use nats request/reply function to call erdis.kvo which will operate on nats k/v
 
 ---
 
-todo: list_set(index), list_get(index)
+todo: add json dictionary functions
 
-todo: [option ? to] enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" 
+todo: list_set(index), list_get(index)
 
 todo: add set functions 
 
 todo: add sorted-set functions 
 
-rodo: add json dictionary functions
-
 todo: add next round of better return codes and error catching
 
 todo: debug flag
+
+todo: [option ? to] enforce nats k/v "data type" using the k/v's key e.g. "my.stuff.list" vs "my.stuff.set" 
 
 todo: implement option for k/v locking and/or update-collision detection  
