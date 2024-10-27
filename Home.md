@@ -4,7 +4,7 @@ mvp / poc / doing limited functionality
 
 currently only has some list functions
 ___
-use nats request/reply function to call erdis.kvo which will operate on nats k/v value as if it were a list (append, remove, find) 
+use nats request/reply function to call erdis.kvo which will operate on nats k/v value as if it were a list e.g. append, remove
 
 ---
 
